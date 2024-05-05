@@ -8,7 +8,11 @@ Suppose a problem is about a car starting from rest. It accelerates for some $\D
 
 With our current logic, once some $x$ is known about the object, we assume "it's known" and never ask about it again. But in actuality, the $x$ is made unique by some $\Delta t$ that it's attached to.  So really each of these $\Delta t$'s should be $\Delta t_1$ (accelerate), $\Delta t_2$ (coast) and $\Delta t_3$ (decelerate), and there could possibly be $3$ different $x=...$ and $v=...$ equations associated with each $\Delta t_n$.
 
-So the subscript on the $\Delta t$, let's call it the "sequence" number is the 4th parameter we'll need to pull from the binary string. We can talk about it more on Thursday.
+In a nutshell, physics problems do tend be worded about sequences of things that can happen to an object, and in each sequence the $x=...$ and $v=...$ equations are different. Stated another way, every time the acceleration of an object changes, the object gets another set of $x=...$ and $v=...$ equations for that acceleration.
+
+For now: So the subscript on the $\Delta t$, let's call it the "sequence" number is the 4th parameter we'll need to pull from the binary string. We can talk about it more on Thursday.
+
+
 
 
 # 24-April-2024
