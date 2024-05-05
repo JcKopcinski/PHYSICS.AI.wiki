@@ -6,7 +6,7 @@ Justin: I spend a bunch of time working on the constraints between variables tha
 
 Suppose a problem is about a car starting from rest. It accelerates for some $\Delta t$, coasts for some $\Delta t$, and then decelerates for still another $\Delta t$.  Each of these $\Delta t$'s are attached to their own sets of equations ( $x=x_0+v_0\Delta t+\frac{1}{2}a\Delta t^2$ and $v=v_0+a\Delta t$).  
 
-With our current logic, once some $x$ is known about the object, we assume "it's known" and never ask about it again. But in actuality, the $x$ is made unique by some $\Delta t$ that it's attached to.  So really each of these $\Delta t$'s should be $\Delta t_1$ (accelerate), $\Delta t_2$ (coast) and $\Delta t_3$ (decelerate), and there could possibly be $3$ different $x=$ and $v=$ equations associated with each $\Delta t_n$.
+With our current logic, once some $x$ is known about the object, we assume "it's known" and never ask about it again. But in actuality, the $x$ is made unique by some $\Delta t$ that it's attached to.  So really each of these $\Delta t$'s should be $\Delta t_1$ (accelerate), $\Delta t_2$ (coast) and $\Delta t_3$ (decelerate), and there could possibly be $3$ different $x=...$ and $v=...$ equations associated with each $\Delta t_n$.
 
 So the subscript on the $\Delta t$, let's call it the "sequence" number is the 4th parameter we'll need to pull from the binary string. We can talk about it more on Thursday.
 
