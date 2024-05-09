@@ -14,7 +14,7 @@ knowns = [
 ```
 
 
-2. Calculate "fitness" of the binary string (see slides).
+2. Calculate "fitness" of the binary string (see slides [here](https://github.com/JcKopcinski/PHYSICS.AI/blob/main/10may_justin.pdf)).
 
 3. Add an `if` statement to your logic (between the prompt and `known.append(...)` to be sure you're not asking about questions that have already been asked about.
 
