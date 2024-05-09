@@ -18,6 +18,8 @@ knowns = [
 
 3. Add an `if` statement to your logic (between the prompt and `known.append(...)`) to be sure you're not asking about questions that have already been asked about.
 
+4. I'll keep plugging away at the constraints and warnings bit with the hope I can give you a single function called `warn_them` (or something like that) that returns a `True` or `False` on if you should accept a "yes" answer from the student or not.
+
   
 # 6-May-2024
 
