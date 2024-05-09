@@ -1,5 +1,24 @@
 # PHYSICS.AI
 
+# 9-May-2024
+
+Justin to do
+
+  1. Pull the sequence number (i.e. the 4th number) from the binary string and include it verbatim into the `knowns` data structure, so `knowns` will look like:
+
+```python
+knowns = [
+            {"object": 3, "equation": 2, "variable": 1, "seq_num": 5,"response": "the speed of the stone after it accelerated"},
+            {"object": 5, "equation": 1, "variable": 2, "seq_num": 2,"response": "it says the the truck is initally at x=0"}
+]
+```
+
+
+  1. Calculate "fitness" of the binary string (see slides).
+
+  1. Add an `if` statement to your logic (between the prompt and `known.append(...)` to be sure you're not asking about questions that have already been asked about.
+
+  
 # 6-May-2024
 
 Justin: I spend a bunch of time working on the constraints between variables that we discussed.  I keep running into an issue: we need to pull a 4th variable from the binary string.  Reminder: we're pulling 3 numbers from the binary string right now (object #, equation #, variable #)? I think We need to start pulling 4.  Why? It has to do with the physics equations.  In particular, the $\Delta t$. Here's an example:
