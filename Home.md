@@ -2,9 +2,9 @@
 
 # 9-May-2024
 
-Justin to do
+Justin: moving along...
 
-  1. Pull the sequence number (i.e. the 4th number) from the binary string and include it verbatim into the `knowns` data structure, so `knowns` will look like:
+1. Pull the sequence number (i.e. the 4th number) from the binary string and include it verbatim into the `knowns` data structure, so `knowns` will look like:
 
 ```python
 knowns = [
@@ -14,9 +14,9 @@ knowns = [
 ```
 
 
-  1. Calculate "fitness" of the binary string (see slides).
+2. Calculate "fitness" of the binary string (see slides).
 
-  1. Add an `if` statement to your logic (between the prompt and `known.append(...)` to be sure you're not asking about questions that have already been asked about.
+3. Add an `if` statement to your logic (between the prompt and `known.append(...)` to be sure you're not asking about questions that have already been asked about.
 
   
 # 6-May-2024
