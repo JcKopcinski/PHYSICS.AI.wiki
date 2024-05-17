@@ -7,7 +7,7 @@ A couple of things to work on:
 ## Justin
 1. For a given equation in a given sequence: Suppose the equation has N free variables.  If the knowledge-base shows M of those N variables are known, and M=N-1, then automatically solve for the remaining variable, print a fun message about this being done (or discovered) and auto-insert the new known into the knowledge-based structure.
 
-2. If the student knows $v_0$ (in the context of $v=v_0+a\Delta t$, be sure it gets logged as a known in both $v=v_0+a\Delta t$ and $x=x_0+v_0\Delta t+\frac{1}{2}a\Delta t^2$.
+2. If the student knows $v_{x0}$ (in the context of $v=v_0+a\Delta t$), be sure it gets logged as a known in all equations that $v_{x0}$ may appear in (in this case both $v=v_0+a\Delta t$ and $x=x_0+v_0\Delta t+\frac{1}{2}a\Delta t^2$).  $\Delta t$ for example appears in all equations.
 
 ## Tom
 1. Integrate warning code with Justin's binary-string/Q&A code for testing on this end.
