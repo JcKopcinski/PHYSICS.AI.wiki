@@ -1,15 +1,15 @@
 # PHYSICS.AI
 
-#17-May-2024
+# 17-May-2024
 
 A couple of things to work on:
 
-##Justin
+## Justin
 1. For a given equation in a given sequence: Suppose the equation has N free variables.  If the knowledge-base shows M of those N variables are known, and M=N-1, then automatically solve for the remaining variable, print a fun message about this being done (or discovered) and auto-insert the new known into the knowledge-based structure.
 
 2. If the student knows $v_0$ (in the context of $v=v_0+a\Delta t$, be sure it gets logged as a known in both $v=v_0+a\Delta t$ and $x=x_0+v_0\Delta t+\frac{1}{2}a\Delta t^2$.
 
-##Tom
+## Tom
 1. Integrate warning code with Justin's binary-string/Q&A code for testing on this end.
 
 2. OR write up docs for Justin to integrate warning system into his code.
