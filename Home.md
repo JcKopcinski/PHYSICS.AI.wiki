@@ -9,6 +9,14 @@ A couple of things to work on:
 
 2. If the student knows $v_{x0}$ (in the context of $v=v_{0x}+a\Delta t$), be sure it gets logged as a known in all equations that $v_{x0}$ may appear in (in this case both $v=v_{0x}+a\Delta t$ and $x=x_0+v_{0x}\Delta t+\frac{1}{2}a\Delta t^2$).  $\Delta t$ for example appears in all equations.
 
+3. Integrate warnings into your Q&A code. Here's how
+
+  1. Grab the two files in the `ConstraintWarning` folder and place them in your working Python folder
+ 
+  1.  At the top of your Python code, do a `from constraintwarning import ConstraintWarning`
+
+  1. 
+
 ## Tom
 1. Integrate warning code with Justin's binary-string/Q&A code for testing on this end.
 
