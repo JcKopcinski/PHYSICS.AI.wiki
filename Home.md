@@ -5,18 +5,21 @@
 A couple of things to work on:
 
 ## Justin
-1. For a given equation in a given sequence: Suppose the equation has N free variables.  If the knowledge-base shows M of those N variables are known, and M=N-1, then automatically solve for the remaining variable, print a fun message about this being done (or discovered) and auto-insert the new known into the knowledge-based structure.
-
-2. If the student knows $v_{x0}$ (in the context of $v=v_{0x}+a\Delta t$), be sure it gets logged as a known in all equations that $v_{x0}$ may appear in (in this case both $v=v_{0x}+a\Delta t$ and $x=x_0+v_{0x}\Delta t+\frac{1}{2}a\Delta t^2$).  $\Delta t$ for example appears in all equations.
-
 
 ### Integrate warnings into your Q&A code. 
 
   1. Grab the two files in the `ConstraintWarning` folder and place them in your working Python folder
  
-  1.  At the top of your Python code, do a `from constraintwarning import ConstraintWarning`
+  1. At the top of your Python code, do a `from constraintwarning import ConstraintWarning`
 
   1. 
+
+
+### General
+
+1. For a given equation in a given sequence: Suppose the equation has N free variables.  If the knowledge-base shows M of those N variables are known, and M=N-1, then automatically solve for the remaining variable, print a fun message about this being done (or discovered) and auto-insert the new known into the knowledge-based structure.
+
+2. If the student knows $v_{x0}$ (in the context of $v=v_{0x}+a\Delta t$), be sure it gets logged as a known in all equations that $v_{x0}$ may appear in (in this case both $v=v_{0x}+a\Delta t$ and $x=x_0+v_{0x}\Delta t+\frac{1}{2}a\Delta t^2$).  $\Delta t$ for example appears in all equations.
 
 ## Tom
 1. Integrate warning code with Justin's binary-string/Q&A code for testing on this end.
