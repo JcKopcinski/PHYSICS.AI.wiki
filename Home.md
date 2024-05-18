@@ -68,12 +68,13 @@ If a user says "yes" to knowing something, do this before logging their known in
 # initiate a new `ConstraintWarning` object. You need to pass it
 # your `knowns` structure, `objects` structure, the `object_num` under scrutiny and the textual name of
 # the variable the user is claiming to know.
-
 knowns_tb = some_conversion_function(knowns_jk)
 warn = ConstraintWarning(knowns_tb,objects,object_num,var_name)
+
 # let the warning logic run (it'll print its own messages, etc.)
 ret = warn.warning_needed()
-# if ret['action' is anything but the word `reject`, then go ahead and accept
+
+# if ret['action'] is anything but the word `reject`, then go ahead and accept
 # the users known
 if ret['action'] != 'reject':
    ...
