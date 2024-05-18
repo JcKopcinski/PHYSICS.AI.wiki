@@ -84,6 +84,12 @@ if ret['action'] != 'reject':
    ...
 ```
 
+#### Integrating an LLM
+
+If you want to integrate an LLM into warning messages, take a look at the [Grok API](https://developers.x.ai/python-sdk/grok/), which looks free and easy to use.
+
+I think just pass it the string: `Rewrite this in narrative form XYZ`, where `XYZ` is whatever the physics solver warning code spits out.
+
 
 
 ### General
