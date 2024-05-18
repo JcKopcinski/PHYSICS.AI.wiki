@@ -42,7 +42,18 @@ A couple of things to work on:
 
 (I found it easier to deal with equations in the code by a text-label instead of a number.)
 
-  1.  I'm not sure how to handle this, but our `known
+  1.  I'm not sure how to handle this, but our "what is known" data structures have different key names. Mine (that is all integrated into my warning code) looks like this
+
+```python
+{'object_num': 1, 'eqn_num': 0, 'var_num': 1, 'seq_num': 2, 'var_name': 'x0', 'response': '0m'}
+```
+
+This means that for `object_num` 1, `equ_num` 0, `var_num` 1, `seq_num`: 2, we know variable `var_name` of `x0` to be `response` of 0m.
+
+Could you 
+   1. either modify your known structure to this format or 
+   1. leave yours as is and write a short conversion function to map your knowns into my knowns?
+
 
 ### General
 
