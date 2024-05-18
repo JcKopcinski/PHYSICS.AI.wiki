@@ -40,6 +40,9 @@ A couple of things to work on:
     }
 ```
 
+(I found it easier to deal with equations in the code by a text-label instead of a number.)
+
+  1.  I'm not sure how to handle this, but our `known
 
 ### General
 
