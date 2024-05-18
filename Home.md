@@ -57,7 +57,7 @@ This means that for `object_num` 1, `equ_num` 0, `var_num` 1, `seq_num`: 2, we k
 
 Could you 
    1. either modify your known structure to this format or 
-   1. leave yours as is and write a short conversion function to map your knowns into my knowns?
+   1. leave yours as is and write a short conversion function to map your knowns into my knowns (see code below).
 
 
 #### How to use
