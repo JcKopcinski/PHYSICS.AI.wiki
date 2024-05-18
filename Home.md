@@ -12,7 +12,33 @@ A couple of things to work on:
  
   1. At the top of your Python code, do a `from constraintwarning import ConstraintWarning`
 
-  1. 
+  1. Add a `label` key to your equations dictionary, so it looks like this:
+
+```python
+ equation_dict = {
+            0: {
+                    "text": "x = x0 + v0x dt + 1/2 ax dt^2", 
+                    "vars": ["x", "x0", "v0x", "ax", "dt"],
+                    "var_count": 5,
+                    "label": "x"
+                },
+
+
+            1: {
+                    "text": "vx = v0x + ax dt",
+                    "vars": ["vx", "v0x", "ax", "dt"],
+                    "var_count": 4,
+                    "label": "vx",
+            },
+
+            2: {
+                    "text": "dt = tf - ti",
+                    "vars": ["dt", "tf", "ti"],
+                    "var_count": 3,
+                    "label": "dt"
+            }
+    }
+```
 
 
 ### General
