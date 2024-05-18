@@ -14,7 +14,7 @@ A couple of things to work on:
  
   1. At the top of your Python code, do a `from constraintwarning import ConstraintWarning`
 
-  1. Add a `label` key to your equations dictionary, so it looks like this:
+  1. Add a `label` key to each equation in your equation dictionary, so it looks like this:
 
 ```python
  equation_dict = {
